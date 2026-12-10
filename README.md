@@ -1,32 +1,53 @@
-# Hello-GitHub-Repository
-My first repository on GitHub!
-# Sales Data Analysis Using Excel
+Customer Churn Analysis Using Python
 
-## Project Overview
-Analyzed 1000 rows of sales data using Microsoft Excel.
+Project Overview
 
-## Tools Used
+This project analyzes customer churn data using Python to understand customer behavior and identify patterns related to customer retention.
+
+Tools & Technologies
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Google Colab
 - Microsoft Excel
-- Pivot Tables
-- Excel Charts
-- Data Cleaning
 
-## Project Tasks
-- Data Cleaning
-- Duplicate Checking
-- Product-wise Sales Analysis
-- Region-wise Sales Analysis
-- Salesperson Performance
-- Profit Analysis
-- Interactive Dashboard
+Dataset
 
-## Key KPIs
-- Total Sales
-- Total Profit
-- Total Orders
+- 1,000 customer records
+- Gender, Age, City
+- Subscription Plan
+- Monthly Charges
+- Tenure
+- Payment Mode
+- Support Calls
+- Churn Status
 
-## Conclusion
-Created a Sales Dashboard to understand
-business performance and support decisions.
-## Excel Dashboard
-![Excel Dashboard](Excel-Dashboard.png)
+Note: This is a synthetic dataset created for learning and portfolio purposes.
+
+Key Analysis
+
+- Data cleaning and missing-value checks
+- Duplicate record analysis
+- Overall customer churn rate
+- Subscription-wise churn analysis
+- City-wise churn analysis
+- Monthly charges vs. churn
+- Tenure-wise churn analysis
+- Payment mode-wise churn analysis
+- Support calls vs. churn
+- KPI summary and Excel reporting
+
+Project Files
+
+- "Customer_Churn_Analysis.ipynb" – Python analysis notebook
+- "Customer_Churn_Report.xlsx" – Excel report
+
+Key Findings
+
+The analysis calculates customer churn rates across different subscription plans, cities, tenure groups, payment modes, and support-call counts.
+
+Conclusion
+
+This project demonstrates practical data cleaning, exploratory data analysis, data visualization, and business reporting skills using Python.
